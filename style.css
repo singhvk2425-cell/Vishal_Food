@@ -1,0 +1,61 @@
+/* General Setup */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background-color: #f8f9fa; color: #333; }
+.section { padding: 40px 10%; }
+h2 { font-weight: 700; margin-bottom: 20px; color: #1c1c1c; }
+
+/* Navbar CSS */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 10%; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: fixed; width: 100%; top: 0; z-index: 1000;
+}
+.logo { font-size: 28px; font-weight: 700; color: #e03a3c; text-transform: uppercase; } /* Vishal Red color */
+.address-box { color: #666; font-size: 14px; cursor: pointer; }
+.address-box i { color: #e03a3c; margin-right: 5px; }
+.nav-actions { display: flex; gap: 15px; }
+.btn-login, .btn-cart {
+    padding: 10px 20px; border-radius: 5px; border: none; cursor: pointer; font-weight: 600;
+}
+.btn-login { background: none; color: #333; }
+.btn-cart { background-color: #e03a3c; color: white; }
+
+/* Hero Section CSS */
+.hero {
+    margin-top: 80px; /* To account for fixed navbar */
+    height: 60vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), 
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop');
+    background-size: cover; background-position: center;
+    display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+}
+.hero-content h1 { font-size: 40px; font-weight: 700; }
+.hero-content h1 span { color: #e03a3c; }
+.hero-content p { font-size: 18px; margin: 15px 0 30px; opacity: 0.9; }
+.search-bar { display: flex; background: white; border-radius: 8px; overflow: hidden; max-width: 600px; margin: 0 auto; }
+.search-bar input { flex: 1; padding: 15px; border: none; outline: none; font-size: 16px; }
+.search-bar button { padding: 0 25px; background-color: #e03a3c; color: white; border: none; cursor: pointer; font-weight: 600; }
+
+/* Categories CSS */
+.category-container { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 20px; }
+.category-card { text-align: center; cursor: pointer; transition: 0.3s; }
+.category-card:hover { transform: scale(1.1); }
+.category-card img { width: 80px; height: 80px; }
+.category-card p { margin-top: 10px; font-weight: 600; font-size: 14px; }
+
+/* Restaurants CSS */
+.restaurant-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.res-card {
+    background: white; border-radius: 12px; overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: 0.3s; cursor: pointer;
+}
+.res-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.15); }
+.res-card img { width: 100%; height: 200px; object-fit: cover; }
+.res-details { padding: 15px; }
+.res-details h3 { font-size: 18px; font-weight: 600; color: #1c1c1c; }
+.res-details .cuisine { font-size: 14px; color: #666; margin: 5px 0 10px; }
+.res-info { display: flex; justify-content: space-between; align-items: center; font-size: 14px; }
+.rating { background-color: #48c479; color: white; padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+.time, .price { color: #555; }
+
+/* Footer CSS */
+footer { text-align: center; padding: 20px; background-color: white; border-top: 1px solid #eee; margin-top: 30px; font-size: 14px; color: #777; }
